@@ -6,6 +6,11 @@
 
 *A complete preservation and turnkey execution package for **Silver** (1999) by Infogrames, running on a pre-configured 86Box Windows 98 SE emulated machine.*
 
+> [!IMPORTANT]
+> **Verdante does not contain the game.** No file from *Silver* is provided in this repository or in its releases:
+> no CD image, no game data, no executable. **You must bring your own CD 1 and CD 2 ISO images**, made from a copy of
+> the 1999 game that you own. Verdante only provides the emulated machine and the tools to run your copy in it.
+
 ---
 
 ## 📌 Project Intent & Preservation Notice
@@ -28,7 +33,7 @@ To address modern compatibility, a modern port was published by THQ Nordic on St
 
 Because of these issues, **Verdante** was engineered through extensive trial and error to bypass modern port limitations entirely. Countless hours were spent testing combinations of retro hardware components, BIOS ROMs, CD-ROM read speeds, and precise driver pairings to discover the exact "sweet spot" that preserves the genuine original experience.
 
-* **Not for Distribution of Copyrighted Media:** This repository and its releases do not aim to distribute commercial software illegally.
+* **No game files, ever:** this repository and its releases contain no file from *Silver*. The CD 1 and CD 2 ISO images are yours to provide, from a copy of the game you own.
 * **Support the Developers & Publishers:** We strongly encourage everyone to legally obtain and own copies of the games they love. Please ensure you own an official retail copy or a digital version (such as from Steam or GOG) to support the rights holders before utilizing this archival package.
 
 https://github.com/user-attachments/assets/ed05338f-d845-4c1e-a0ee-8c57865ad932
@@ -60,36 +65,44 @@ Unlike a standard virtual machine (like VirtualBox), **Verdante** uses **86Box**
 
 For those inspecting the complete release layout, the archive is structured as follows:
 
-* `Silver/` — Contains the game source media separated into language-specific folders:
-    * `Silver French/` — CD 1 & CD 2 ISOs for the French version.
-    * `Silver English/` — CD 1 & CD 2 ISOs for the English version.
-* `Game Solutions/` — Archived HTML walkthroughs and guides preserved from historical fan websites.
-* `machine/` — Houses the core virtual machine compressed archive (`PC-Silver-Win98-Stable.zip`).
-* `drivers/` — *(Complete Edition only)* Contains raw driver ISOs and the Windows 98 installation media used to build the environment.
+* `Silver/` — Where **you** put your own CD images (none is provided), in the folder of their language:
+    * `SILVER [FRENCH]/` — your French `Silver (1999) - CD 1.iso` and `Silver (1999) - CD 2.iso`.
+    * `SILVER [ENGLISH]/` — your English `Silver (1999) - CD 1.iso` and `Silver (1999) - CD 2.iso`.
+* `Game Soluce/` — Archived HTML walkthroughs and guides preserved from historical fan websites.
+* `machine/` — Houses the virtual machine compressed archive (`PC-Silver-Win98-stable.zip`): Windows 98 SE with its drivers, **without the game** (you install it in the machine from your own CDs).
+* `drivers/` — The driver ISOs used to build the machine (Voodoo3, sound, DirectX 8.1).
 * `roms/` — Contains the comprehensive 86Box component ROM set (~112 MB) used for hardware validation and testing.
 
 ---
 
 ## 📥 Downloads & Releases
 
-Due to file size limits on GitHub, **the source code repository itself does not contain the runtime binaries or game assets**. 
+Due to file size limits on GitHub, **the source code repository itself does not contain the runtime binaries**. Neither the repository nor the releases contain any game asset.
 
 👉 **Head over to the [GitHub Releases tab](../../releases) to download the package archives.**
 
 In the Releases section, you will find the complete, ready-to-run package:
 
-1. **The Core Archive (~1.4 GB):** A turnkey, 100% built execution environment containing pre-configured 86Box, necessary component ROMs, the virtual machine disk image with preinstalled drivers, and the English version of the game.
-2. **French Language Pack:** A separate downloadable ISO containing the French version of the game (texts and dubs) if you prefer to play in French (place it alongside the English version as show above). I strongly recommend you to play it in French if you do understand it, the dubbing is wonderful.
+1. **The Core Archive:** a turnkey execution environment: the pre-configured 86Box, the component ROMs it needs and the virtual machine with its drivers. **It does not include the game**: add your own CD 1 and CD 2 ISO images (see the Quick Start).
 
 *(Note: Separate Windows and Linux targeted archives are provided in the releases to match your host operating system environment.)*
+
+### 🌍 Languages
+
+Verdante was built and set up with the **French** version of the game in mind. The **French and English**
+versions are tested and work. Other languages will likely work too, but they have not been tested yet.
 
 ---
 
 ## 🚀 Quick Start (Windows Setup)
 
 1. Download your preferred archive edition from the **Releases** tab and extract it to a directory of your choice.
-2. Run the **`Silver First Setup.bat`** script located at the root of the project. This will automatically unpack and set up the virtual machine structure from its compressed template.
-3. Once the setup script has completed, use **`Launch Silver.bat`** whenever you want to boot up the game environment.
+2. **Add your own game CDs**: copy your two ISO images into `Silver/SILVER [FRENCH]/` or `Silver/SILVER [ENGLISH]/`,
+   named exactly `Silver (1999) - CD 1.iso` and `Silver (1999) - CD 2.iso`. They are not provided.
+3. Run the **`Silver First Setup.bat`** script located at the root of the project. This will automatically unpack and set up the virtual machine structure from its compressed template.
+4. Once the setup script has completed, use **`Silver Launcher.bat`** whenever you want to boot up the game environment.
+5. **The first time, install Silver inside the machine** from your CD 1 (it is mounted by the launcher): open *My Computer*,
+   the CD drive, and run its setup. Decline the DirectX installation the game offers: DirectX 8.1 is already installed.
 
 ---
 
