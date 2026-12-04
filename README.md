@@ -36,10 +36,6 @@ Because of these issues, **Verdante** was engineered through extensive trial and
 * **No game files, ever:** this repository and its releases contain no file from *Silver*. The CD 1 and CD 2 ISO images are yours to provide, from a copy of the game you own.
 * **Support the Developers & Publishers:** We strongly encourage everyone to legally obtain and own copies of the games they love. Please ensure you own an official retail copy or a digital version (such as from Steam or GOG) to support the rights holders before utilizing this archival package.
 
-### Looking for a Full Remaster?
-
-Verdante keeps the original 1999 experience exactly as it was. If you would rather play *Silver* brought up to today's standards (HD visuals, 60 FPS, lighting effects, co-op and many fixes), have a look at my other project, **[Jarrah](https://github.com/MashiroW/Jarrah)**: a remaster built as a mod for the 2017 release.
-
 https://github.com/user-attachments/assets/ed05338f-d845-4c1e-a0ee-8c57865ad932
 
 ---
@@ -115,6 +111,14 @@ versions are tested and work. Other languages will likely work too, but they hav
 * **Reclaiming Your Mouse Cursor:** Press the **Middle Mouse Button** to release the mouse cursor from the 86Box window back to your host operating system.
 * **Fullscreen / Windowed Toggle:** Press **Ctrl + Alt + Page Up** to switch between fullscreen and windowed mode.
 * **Changing Discs (CD Swapping):** Open the top menu bar of the 86Box window, navigate to the media settings, and swap the ISO file when prompted by the game during multi-disc sequences.
+
+---
+
+## ✨ Looking for a Full Remaster?
+
+Verdante keeps the original 1999 experience exactly as it was. If you would rather play *Silver* brought up to today's standards (HD visuals, 60 FPS, lighting effects, co-op and many fixes), have a look at my other project, **[Jarrah](https://github.com/MashiroW/Jarrah)**: a remaster built as a mod for the 2017 release.
+
+---
 
 ## ⚖️ License
 
